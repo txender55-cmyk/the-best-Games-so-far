@@ -1,0 +1,24 @@
+{
+  "name": "Top-down World Pack",
+  "format": "SVG sprite atlas",
+  "atlas": "topdown-world-sprites.svg",
+  "spriteWidth": 48,
+  "spriteHeight": 48,
+  "columns": 8,
+  "rows": 8,
+  "sheetWidth": 384,
+  "sheetHeight": 384,
+  "origin": "top-left",
+  "coordinates": "pixel",
+  "artStyle": "close top-down, crisp pixel-art shapes, transparent sprite backgrounds",
+  "sprites": [
+    {"id":"grass","x":0,"y":0,"category":"terrain"},{"id":"dirt-path","x":48,"y":0,"category":"terrain"},{"id":"sand","x":96,"y":0,"category":"terrain"},{"id":"water-tile","x":144,"y":0,"category":"terrain"},{"id":"water-edge","x":192,"y":0,"category":"terrain"},{"id":"stone-floor","x":240,"y":0,"category":"terrain"},{"id":"wood-floor","x":288,"y":0,"category":"terrain"},{"id":"flower-bed","x":336,"y":0,"category":"terrain"},
+    {"id":"oak","x":0,"y":48,"category":"nature"},{"id":"pine","x":48,"y":48,"category":"nature"},{"id":"fruit-tree","x":96,"y":48,"category":"nature"},{"id":"palm","x":144,"y":48,"category":"nature"},{"id":"bush","x":192,"y":48,"category":"nature"},{"id":"mushroom","x":240,"y":48,"category":"nature"},{"id":"cattails","x":288,"y":48,"category":"nature"},{"id":"flower-red","x":336,"y":48,"category":"nature"},
+    {"id":"rock-small","x":0,"y":96,"category":"resources"},{"id":"rock-large","x":48,"y":96,"category":"resources"},{"id":"ore-rock","x":96,"y":96,"category":"resources"},{"id":"log","x":144,"y":96,"category":"resources"},{"id":"stump","x":192,"y":96,"category":"resources"},{"id":"crystal","x":240,"y":96,"category":"resources"},{"id":"pumpkin","x":288,"y":96,"category":"resources"},{"id":"berry-bush","x":336,"y":96,"category":"resources"},
+    {"id":"wood-fence","x":0,"y":144,"category":"outdoor-props"},{"id":"stone-fence","x":48,"y":144,"category":"outdoor-props"},{"id":"lamp-post","x":96,"y":144,"category":"outdoor-props"},{"id":"street-sign","x":144,"y":144,"category":"outdoor-props"},{"id":"mailbox","x":192,"y":144,"category":"outdoor-props"},{"id":"well","x":240,"y":144,"category":"outdoor-props"},{"id":"campfire","x":288,"y":144,"category":"outdoor-props"},{"id":"bench","x":336,"y":144,"category":"outdoor-props"},
+    {"id":"cottage","x":0,"y":192,"category":"buildings"},{"id":"blue-house","x":48,"y":192,"category":"buildings"},{"id":"brick-house","x":96,"y":192,"category":"buildings"},{"id":"shop","x":144,"y":192,"category":"buildings"},{"id":"barn","x":192,"y":192,"category":"buildings"},{"id":"tower-house","x":240,"y":192,"category":"buildings"},{"id":"town-hall","x":288,"y":192,"category":"buildings"},{"id":"greenhouse","x":336,"y":192,"category":"buildings"},
+    {"id":"bed","x":0,"y":240,"category":"interior"},{"id":"table","x":48,"y":240,"category":"interior"},{"id":"chair","x":96,"y":240,"category":"interior"},{"id":"bookshelf","x":144,"y":240,"category":"interior"},{"id":"stove","x":192,"y":240,"category":"interior"},{"id":"rug","x":240,"y":240,"category":"interior"},{"id":"pot","x":288,"y":240,"category":"interior"},{"id":"wardrobe","x":336,"y":240,"category":"interior"},
+    {"id":"axe","x":0,"y":288,"category":"items"},{"id":"pickaxe","x":48,"y":288,"category":"items"},{"id":"watering-can","x":96,"y":288,"category":"items"},{"id":"backpack","x":144,"y":288,"category":"items"},{"id":"coin","x":192,"y":288,"category":"items"},{"id":"key","x":240,"y":288,"category":"items"},{"id":"potion","x":288,"y":288,"category":"items"},{"id":"apple","x":336,"y":288,"category":"items"},
+    {"id":"bread","x":0,"y":336,"category":"food"},{"id":"fish","x":48,"y":336,"category":"food"},{"id":"crystal-pickup","x":96,"y":336,"category":"items"},{"id":"car-red","x":144,"y":336,"category":"vehicles"},{"id":"car-blue","x":192,"y":336,"category":"vehicles"},{"id":"van","x":240,"y":336,"category":"vehicles"},{"id":"bicycle","x":288,"y":336,"category":"vehicles"},{"id":"boat","x":336,"y":336,"category":"vehicles"}
+  ]
+}
