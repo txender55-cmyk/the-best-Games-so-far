@@ -1,14 +1,14 @@
-# Close Top-Down NPC Character Pack (100)
+# Close Top-Down NPC Pack — Reworked
 
-A large original pack of **100 close top-down character sprites** for populating an open-world game. The sprites use a unified crisp-pixel style and shared proportions, with palette-varied clothes and skin, different hair colors, four body silhouettes, and a wide range of hats, work gear, glasses, packs, scarves, flowers, and other accessories.
+This replaces the previous NPC atlas with a more deliberate 100-character set. Each character has its own palette, a selected body/clothing construction, a hairstyle or headwear silhouette, and a profession-flavored prop. The library has 10 body constructions, 10 head silhouettes, and 10 prop designs, combined and palette-tuned per NPC. The characters are independently addressable; they are not 100 animation frames.
 
 ## Files
 
-- `npc-characters-100.svg` — transparent 480 × 640 atlas, arranged as 10 columns × 10 rows. Each cell is 48 × 64 pixels. SVG vector art with hard pixel edges; no external dependencies.
-- `npc-characters-100.json` — sprite IDs, atlas coordinates, archetypes, outfit descriptions, accessories, and slicing metadata.
+- `npc-characters-100.svg` — transparent 480 × 640 atlas, 10 columns × 10 rows, each cell 48 × 64 pixels. Includes all vector artwork and labeled NPC symbols.
+- `npc-characters-100.json` — sprite IDs, positions, archetypes, body style and prop metadata.
 
-## Use in a game
+## Slicing
 
-For sprite `npc-001`, crop the atlas at `x: 0, y: 0`, size 48 × 64. Each next column advances x by 48; each row advances y by 64. Coordinates use a top-left origin. Export the atlas to transparent PNG if your engine does not accept SVG, then turn off smoothing/use nearest-neighbor filtering when scaling.
+For `npc001`, crop x=0, y=0, width=48, height=64. Each column advances x by 48 pixels; each row advances y by 64 pixels. Coordinates use a top-left origin. Export the SVG to transparent PNG if your engine needs raster images, and use nearest-neighbor filtering when scaling to preserve the crisp edges.
 
-This is artwork and sprite metadata, not character animation or game logic. Several accessories can be layered to give NPCs distinctive silhouettes. Every character is a separate atlas cell and can be individually selected using the included manifest.
+This is artwork and metadata only—not movement, dialogue, AI, or animation. The SVG uses reusable vector components but has 100 separately styled NPC designs. It is suitable as a base art pack; for a final production game, review the sprites at actual in-game scale and refine any style mismatches.
